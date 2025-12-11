@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsan Branding - Premium Custom Water Bottles in Nagpur</title>
+    <meta name="description" content="Elevate Your Brand with Every Sip. Premium Custom Water Bottles for Hotels, Weddings, and Events in Nagpur.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1615484477774-1b3a0a20a0f2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-bg {
+                background-position: 40%;
+            }
+            
+            .navbar-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            }
+            
+            .navbar-menu.active {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900">Arsan Branding</div>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="font-medium hover:text-blue-800 transition">Services</a>
+                <a href="#gallery" class="font-medium hover:text-blue-800 transition">Gallery</a>
+                <a href="#why-us" class="font-medium hover:text-blue-800 transition">Why Us</a>
+                <a href="#contact" class="font-medium hover:text-blue-800 transition">Contact</a>
+                <a href="tel:+919860176256" class="bg-blue-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-800 transition">Call Now</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden text-gray-700">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="navbar-menu md:hidden">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-3 pb-4">
+                <a href="#services" class="font-medium hover:text-blue-800 transition py-2">Services</a>
+                <a href="#gallery" class="font-medium hover:text-blue-800 transition py-2">Gallery</a>
+                <a href="#why-us" class="font-medium hover:text-blue-800 transition py-2">Why Us</a>
+                <a href="#contact" class="font-medium hover:text-blue-800 transition py-2">Contact</a>
+                <a href="tel:+919860176256" class="bg-blue-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-800 transition text-center">Call Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20 md:pt-40 md:pb-28">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl text-white font-bold mb-6 leading-tight">
+                Elevate Your Brand with Every Sip
+            </h1>
+            <p class="text-xl md:text-2xl text-white mb-10 max-w-3xl mx-auto">
+                Premium Custom Water Bottles for Hotels, Weddings, and Events in Nagpur
+            </p>
+            <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I%20want%20to%20inquire%20about%20custom%20bottles." 
+               target="_blank"
+               class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">
+                Get Free Mockup
+            </a>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="py-8 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                    <span class="font-semibold">FSSAI Compliant</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-certificate text-blue-600 mr-2"></i>
+                    <span class="font-semibold">BIS Certified</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-recycle text-green-600 mr-2"></i>
+                    <span class="font-semibold">100% Recyclable</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-map-marker-alt text-red-600 mr-2"></i>
+                    <span class="font-semibold">Nagpur Based</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-blue-900">Our Services</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Tailored solutions for your unique branding needs</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-utensils text-blue-900 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-blue-900">For Restaurants</h3>
+                    <p class="text-gray-600 mb-6">Turn water into a branding asset. Your logo on every table.</p>
+                    <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I'm%20interested%20in%20custom%20water%20bottles%20for%20my%20restaurant." 
+                       target="_blank"
+                       class="text-blue-900 font-semibold hover:text-blue-700 inline-flex items-center">
+                        Learn More
+                        <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-ring text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-blue-900">For Weddings</h3>
+                    <p class="text-gray-600 mb-6">The perfect souvenir. "Rahul weds Anjali" themed bottles.</p>
+                    <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I'm%20planning%20a%20wedding%20and%20need%20custom%20water%20bottles." 
+                       target="_blank"
+                       class="text-blue-900 font-semibold hover:text-blue-700 inline-flex items-center">
+                        Learn More
+                        <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-building text-blue-800 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-blue-900">For Corporate</h3>
+                    <p class="text-gray-600 mb-6">Events, Seminars, and Office Supplies.</p>
+                    <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I%20need%20custom%20water%20bottles%20for%20corporate%20events." 
+                       target="_blank"
+                       class="text-blue-900 font-semibold hover:text-blue-700 inline-flex items-center">
+                        Learn More
+                        <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-16 md:py-24 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-blue-900">Why Choose Arsan Branding?</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Exceptional quality and service that sets us apart</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-paint-brush text-blue-900 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Free Design Support</h3>
+                    <p class="text-gray-600">We design your label for free. Just share your vision and we'll bring it to life.</p>
+                </div>
+                
+                <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-box-open text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Low MOQ</h3>
+                    <p class="text-gray-600">Order as low as 10 crates. Perfect for small events or testing new markets.</p>
+                </div>
+                
+                <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shipping-fast text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-blue-900">Fast Delivery</h3>
+                    <p class="text-gray-600">2 day delivery in Nagpur. We understand the urgency of your events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-blue-900">Gallery & Mockups</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Inspiration for your custom branded bottles</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1610823036934-a9d9eccaf038?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Hotel Branded Water Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1595136725888-6eddcc143114?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Wedding Custom Water Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1596917613069-7a7e5ce4274f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Corporate Event Water Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1600857062241-98c0a9ed8f4a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Restaurant Branded Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1595136725888-6eddcc143114?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Luxury Wedding Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1610823036934-a9d9eccaf038?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                         alt="Corporate Branded Bottle" 
+                         class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-blue-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Elevate Your Brand?</h2>
+                <p class="text-xl mb-10 max-w-2xl mx-auto">Contact us today for a free consultation and mockup design</p>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-6 mb-12">
+                    <a href="tel:+919860176256" 
+                       class="bg-white text-blue-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-100 transition inline-flex items-center justify-center">
+                        <i class="fas fa-phone-alt mr-3"></i>
+                        Call Now
+                    </a>
+                    <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I%20want%20to%20inquire%20about%20custom%20bottles." 
+                       target="_blank"
+                       class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition inline-flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-3"></i>
+                        WhatsApp Us
+                    </a>
+                </div>
+                
+                <div class="border-t border-blue-700 pt-8 mt-8">
+                    <p class="mb-2"><i class="fas fa-map-marker-alt mr-3"></i> Nagpur, Maharashtra</p>
+                    <p class="mb-2"><i class="fas fa-phone-alt mr-3"></i> +91 9860176256</p>
+                    <div class="flex justify-center space-x-6 mt-6">
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>Copyright © 2025 Arsan Branding. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919860176256?text=Hi%20Arsan%20Branding,%20I%20want%20to%20inquire%20about%20custom%20bottles." 
+       target="_blank"
+       class="floating-whatsapp bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- JavaScript for mobile menu toggle -->
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
